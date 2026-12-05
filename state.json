@@ -1,0 +1,47 @@
+{
+ "up": {
+  "600062700|401933605": "2026-12-05T16:46:41.164734+00:00",
+  "600062700|401933602": "2026-12-05T17:46:10.461698+00:00"
+ },
+ "final": {
+  "600062700|401933605": "2026-12-05T16:59:02.111019+00:00",
+  "600062700|401933602": "2026-12-05T18:03:37.338209+00:00"
+ },
+ "post_seen": {
+  "600062700|401933605": "2026-12-05T16:59:02.111019+00:00",
+  "600062700|401933602": "2026-12-05T18:03:37.338209+00:00"
+ },
+ "dead": {},
+ "updated": "2026-12-05T18:03:37.338209+00:00",
+ "debug": {
+  "bets": [
+   [
+    "Gnizdi... vs Satybaldiev"
+   ],
+   [
+    "Duclos vs Rodrig..."
+   ]
+  ],
+  "fights": [
+   "Robert Bryczek vs Anvarbek Daniyalbekov: post",
+   "JunYong Park vs Marco Tulio: post",
+   "Mehemmedeli Osmanli vs Pavel Andrusca: post",
+   "Bruno Silva vs Jafel Filho: post",
+   "Matthieu Letho Duclos vs Modestino Rodrigues: post",
+   "Mateusz R\u0119becki vs Elves Brener: post",
+   "Abdul Hussein vs Hecher Sosa: post",
+   "Uran Satybaldiev vs Ivan Gnizditskiy: post",
+   "Ion Cutelaba vs Magomed Tuchalov: in",
+   "Mairon Santos vs Akbar Abdullaev: pre",
+   "Levan Chokheli vs Islam Dulatov: pre",
+   "Gabriel Santos vs Luke Riley: pre",
+   "Yaroslav Amosov vs Ian Machado Garry: pre",
+   "Israel Adesanya vs Roman Kopylov: pre"
+  ],
+  "matched": [
+   "Uran Satybaldiev: ['Satybaldiev ML']",
+   "Matthieu Letho Duclos: ['Duclos ML']"
+  ],
+  "on_deck": []
+ }
+}
