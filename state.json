@@ -1,0 +1,22 @@
+{
+ "alerts": [],
+ "paper_1h": {},
+ "opens": {},
+ "paper_1h_record": {
+  "under": 0,
+  "over": 0,
+  "push": 0,
+  "units": 0.0
+ },
+ "updated": "2026-12-05T18:05+00:00",
+ "close": {},
+ "cfp_trends": {},
+ "alert_record": {
+  "w": 0,
+  "l": 0,
+  "p": 0,
+  "avg_clv": null
+ },
+ "cfp_value_sent": [],
+ "bigfav_sent": []
+}
